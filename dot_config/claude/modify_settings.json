@@ -341,7 +341,6 @@ managed=$(cat <<'MANAGED_JSON'
       "allowWrite": [
         "/var/folders/*/*/T/**",
         "~/.bun/install/**",
-        "~/.local/share/aquaproj-aqua/**",
         "~/Library/Caches/mise/**"
       ],
       "denyRead": [
