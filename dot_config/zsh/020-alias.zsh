@@ -1,3 +1,5 @@
+[[ -n "$CLAUDECODE" ]] && return
+
 ## alias設定
 # 関数内でもエイリアスを有効にする
 setopt aliases
