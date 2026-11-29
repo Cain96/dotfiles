@@ -33,10 +33,6 @@ For any `https://github.com/` URL, use the `gh` command first:
 
 Fall back to WebFetch or other tools only if `gh` is unavailable or fails.
 
-## Basic Unix Commands
-
-Run basic Unix commands via full paths to avoid shell aliases and functions: `/bin/ls`, `/bin/cat`, `/usr/bin/find`, `/usr/bin/grep`.
-
 ## Security and Quality Standards
 
 Never:
