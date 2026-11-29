@@ -42,6 +42,26 @@
       ],
     },
   ],
+  /**
+   * 1password/cli は aqua registry で type: http のため、github-releases では見つからない
+   * 1Password の更新チェック API から最新の安定版を取る。API は公開日を返さない
+   */
+  packageRules: [
+    {
+      matchDatasources: ["github-releases"],
+      matchPackageNames: ["1password/cli"],
+      overrideDatasource: "custom.1password-cli",
+      minimumReleaseAgeBehaviour: "timestamp-optional",
+    },
+  ],
+  customDatasources: {
+    "1password-cli": {
+      defaultRegistryUrlTemplate: "https://app-updates.agilebits.com/check/1/0/CLI2/en/2.0.0/N",
+      transformTemplates: [
+        '{"releases": [{"version": "v" & version, "changelogUrl": relnotes}], "homepage": "https://developer.1password.com/docs/cli/"}',
+      ],
+    },
+  },
   prConcurrentLimit: 10,
   configMigration: true,
   vulnerabilityAlerts: {
