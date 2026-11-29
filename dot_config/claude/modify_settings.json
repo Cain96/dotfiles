@@ -201,6 +201,15 @@ managed=$(cat <<'MANAGED_JSON'
             "command": "rtk hook claude"
           }
         ]
+      },
+      {
+        "matcher": "mcp__.*__wrap_up",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ~/.config/claude/hooks/japanese-guard.py"
+          }
+        ]
       }
     ],
     "PostToolUse": [
@@ -241,6 +250,14 @@ managed=$(cat <<'MANAGED_JSON'
           {
             "type": "command",
             "command": "osascript -e 'display notification \"処理が完了しました！\" with title \"Claude Code\" sound name \"Crystal\"'"
+          }
+        ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ~/.config/claude/hooks/japanese-guard.py"
           }
         ]
       }
@@ -343,10 +360,12 @@ managed=$(cat <<'MANAGED_JSON'
       "docker:*",
       "npm run test*",
       "agent-browser*",
+      "orca:*",
       "rtk git:*",
       "rtk gh:*",
       "rtk docker:*",
-      "rtk npm run test*"
+      "rtk npm run test*",
+      "rtk orca:*"
     ]
   },
   "effortLevel": "high",
