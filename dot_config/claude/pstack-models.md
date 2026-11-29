@@ -8,9 +8,9 @@ perf-issue: opus
 hillclimb: opus
 judgment and prose: opus
 strongest judgment: opus
-how explorer: opus
+how explorer: sonnet
 how explainer: opus
-why investigators: opus
+why investigators: sonnet
 why synthesizer: opus
 reflect tooling: opus
 reflect judgment, divergent, synthesizer: opus
