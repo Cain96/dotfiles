@@ -31,7 +31,8 @@ managed=$(cat <<'MANAGED_JSON'
     "NPM_CONFIG_CACHE": "/tmp/claude/npm-cache",
     "SECURITY_REVIEW_MODEL": "claude-sonnet-5-5",
     "SG_AGENTIC_MODEL": "claude-sonnet-5-5",
-    "CLAUDE_CODE_SUBAGENT_MODEL": "claude-sonnet-5-5"
+    "CLAUDE_CODE_SUBAGENT_MODEL": "claude-sonnet-5-5",
+    "CLAUDE_CODE_EXPERIMENTAL_CODE_MODE": "0"
   },
   "attribution": {
     "commit": "🤖 Generated with Claude Code",
