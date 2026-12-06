@@ -9,7 +9,6 @@ export FZF_DEFAULT_OPTS="
   --tabstop=2
 "
 
-# ctrl + r だけを fzf の履歴検索にする
 if command -v fzf &> /dev/null; then
   FZF_CTRL_T_COMMAND= FZF_ALT_C_COMMAND= source <(fzf --zsh)
 fi
