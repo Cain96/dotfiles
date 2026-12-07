@@ -180,6 +180,15 @@ managed=$(cat <<'MANAGED_JSON'
             "command": "~/.config/claude/hooks/inject-github-username.sh"
           }
         ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/bin/sh -c 'rex __internal session-start --agent claude 2>/dev/null || true'",
+            "timeout": 5
+          }
+        ]
       }
     ],
     "PreToolUse": [
@@ -325,6 +334,7 @@ managed=$(cat <<'MANAGED_JSON'
   "sandbox": {
     "enabled": true,
     "autoAllowBashIfSandboxed": true,
+    "enableWeakerNetworkIsolation": true,
     "allowUnsandboxedCommands": false,
     "network": {
       "allowedDomains": [
