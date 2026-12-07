@@ -365,13 +365,11 @@ managed=$(cat <<'MANAGED_JSON'
     },
     "excludedCommands": [
       "git:*",
-      "gh:*",
       "docker:*",
       "npm run test*",
       "agent-browser*",
       "orca:*",
       "rtk git:*",
-      "rtk gh:*",
       "rtk docker:*",
       "rtk npm run test*",
       "rtk orca:*"
