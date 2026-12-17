@@ -347,7 +347,12 @@ managed=$(cat <<'MANAGED_JSON'
       "allowWrite": [
         "/var/folders/*/*/T/**",
         "~/.bun/install/**",
-        "~/Library/Caches/mise/**"
+        "~/Library/Caches/mise/**",
+        "~/.local/state/mise/**",
+        "~/.safe-chain/certs/**"
+      ],
+      "denyWrite": [
+        "~/.local/state/mise/trusted-configs/**"
       ],
       "denyRead": [
         "~/.ssh/**",
