@@ -351,6 +351,9 @@ managed=$(cat <<'MANAGED_JSON'
         "~/.local/state/mise/**",
         "~/.safe-chain/certs/**"
       ],
+      "denyWrite": [
+        "~/.local/state/mise/trusted-configs/**"
+      ],
       "denyRead": [
         "~/.ssh/**",
         "~/.aws/credentials",
