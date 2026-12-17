@@ -338,6 +338,9 @@ managed=$(cat <<'MANAGED_JSON'
         "deno.land",
         "*.anthropic.com"
       ],
+      "allowUnixSockets": [
+        "~/Library/Application Support/rex/server.sock"
+      ],
       "allowLocalBinding": true
     },
     "filesystem": {
