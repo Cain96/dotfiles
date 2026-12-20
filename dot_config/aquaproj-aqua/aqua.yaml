@@ -12,5 +12,5 @@ packages:
   - name: direnv/direnv@v2.38.2
   - name: 1password/cli@v2.42.0
   - name: aws/copilot-cli@v1.34.1
-  - name: go-task/task@v3.54.0
+  - name: go-task/task@v3.55.0
   - name: cli/cli@v2.107.0
