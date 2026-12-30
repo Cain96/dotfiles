@@ -47,7 +47,7 @@ jobs:
         env:
           AQUA_CONFIG: ".aqua/aqua.yaml"
         with:
-          aqua_version: "v2.66.6"
+          aqua_version: "v2.66.7"
 
       - name: Run pinact
         run: pinact run --check
